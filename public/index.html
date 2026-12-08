@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CakeSell – Cake Marketplace</title>
+<meta name="description" content="Shop cakes, cupcakes, chocolates, brownies and cookies from many local bakers, baked fresh to order.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=20261120b">
+<link rel="stylesheet" href="css/theme.css?v=20261201a">
+</head>
+<body class="glass">
+<header class="site-header">
+  <div class="container hd">
+    <button class="iconbtn menu-btn" data-act="togglenav" aria-label="Menu">
+      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="logo" href="#/"><img src="assets/logo.png" alt=""><b class="wm">Cake<span>Sell</span></b></a>
+    <nav id="mainnav" class="mainnav" aria-label="Main">
+      <a href="#/" data-h="home">Home</a>
+      <a href="#/search?cat=cake" data-h="cat:cake">Cake</a>
+      <a href="#/search?cat=cupcake" data-h="cat:cupcake">Cupcakes</a>
+      <a href="#/search?cat=chocolate" data-h="cat:chocolate">Chocolate</a>
+      <a href="#/search?cat=cookies" data-h="cat:cookies">Brownies &amp; Cookies</a>
+      <a href="#/search?cat=others" data-h="cat:others">Others</a>
+      <a href="#/shops" data-h="shops">Shops</a>
+      <a href="#/help" data-h="help">Help</a>
+    </nav>
+    <div class="hd-icons">
+      <button class="iconbtn" data-act="togglesearch" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <div class="usermenu">
+        <button class="iconbtn" data-act="usermenu" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </button>
+        <div id="userDrop" class="dropdown" hidden></div>
+      </div>
+      <a class="iconbtn" href="#/wishlist" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        <b id="wishCount" class="badge" hidden></b>
+      </a>
+      <button class="iconbtn" data-act="opencart" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <b id="cartCount" class="badge" hidden></b>
+      </button>
+      <a id="msgLink" class="iconbtn" href="#/messages" aria-label="Messages">
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/></svg>
+        <b id="msgCount" class="badge" hidden></b>
+      </a>
+    </div>
+  </div>
+  <div id="searchBar" class="container searchbar" hidden>
+    <form class="search" id="searchForm" autocomplete="off">
+      <input id="searchInput" placeholder="Search cakes, shops, brownies…" aria-label="Search">
+      <button aria-label="Search">Search</button>
+    </form>
+  </div>
+</header>
+<div id="pagenav" class="container pagenav" hidden>
+  <button type="button" class="navbtn" data-act="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back</span></button>
+  <a class="navbtn" href="#/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+</div>
+<main id="app" class="container"></main>
+<footer class="footer">
+  <div class="container foot-grid">
+    <div>
+      <h3>CakeSell</h3>
+      <p>A marketplace for freshly baked cakes. Many local bakers, one place to order for every celebration.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#/search">Shop Cakes</a>
+      <a href="#/shops">All Shops</a>
+      <a href="#/seller">Sell on CakeSell</a>
+    </div>
+    <div>
+      <h4>Customer Care</h4>
+      <a href="#/help">FAQ</a>
+      <a href="#/help">Delivery Info</a>
+      <a href="#/orders">My Orders</a>
+    </div>
+    <div id="footOffers" hidden>
+      <h4>Offers</h4>
+      <p></p>
+    </div>
+  </div>
+  <div class="container foot-base">© 2026 CakeSell. All rights reserved.</div>
+</footer>
+<div id="drawerRoot"></div>
+<div id="modalRoot"></div>
+<div id="toasts"></div>
+<script src="js/admin.js?v=20261208a"></script>
+<script src="js/app.js?v=20261208a"></script>
+</body>
+</html>
